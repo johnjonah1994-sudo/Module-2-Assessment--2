@@ -1,0 +1,252 @@
+html, body {
+   margin: 0;
+   padding: 0;
+   background-color: #f4f4f4;
+   height: 100%; 
+}
+
+/*========== BODY ==========*/
+
+body{
+    font-family: sans-serif;
+    
+    margin: 0;
+    padding: 0;
+    
+    height: 100%;
+}
+
+.body-home {
+    background-image: url(images/background-1.jpeg);
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.body-meals {
+    background-image: url(images/background-blur.jpeg);
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/*========== HEADER ==========*/
+
+.header {
+    
+    width: 100%;
+    height: 70px;
+    top: 0;
+    
+    background-color: black;
+    position: fixed;
+    text-align: center;
+}
+
+.header i {
+    float: left;
+    padding: 17px 0px 0px 17px;
+    color:#ffffff;
+    font-size: 20px;
+}
+
+.header img {
+    height: 70px;
+    margin-bottom: 20px;
+}
+
+#home-logo-text {
+    width: auto;
+    margin: auto;
+    display: block;
+    padding: 25px;
+}
+/*========== HOME PAGE ==========*/
+
+#home-logo-img{
+    width: 50px;
+    display: block;
+    margin: auto;
+    padding: 25px 10px 10px 10px;
+}
+
+#home-logo-text{
+    width: auto;
+    margin: auto;
+    display: block;
+    padding: 25px;
+}
+
+
+/*===== HOME PAGE MENU =====*/
+
+
+.home-menu-items{
+    text-decoration: none;
+    text-transform: uppercase;
+    
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: bold;
+    text-align: center;
+    border:  solid #ffffff;
+    
+    display: block;
+    margin: auto;
+    margin-bottom: 10px;
+    width: 80%;
+}
+
+/*========== MEALS PAGE ==========*/
+
+#meals {
+    padding-top: 60px;
+}
+
+/*===== MEALS PAGE ITEMS =====*/
+
+.meals-list a {
+    text-decoration: none;
+}
+
+.meals-list-items{
+    border: 5px solid #f5f1e8;
+    margin: 10px;
+}
+
+.meals-list-items h1 {
+    font-weight: bold;
+    font-size: 20px;
+    color: #d4af37;
+    padding-left: 10px;
+}
+
+.meals-list-items i {
+    float: right;
+    color: #ffffff;
+    padding-right: 10px;
+}
+.meals-list-items p {
+    font-size: 15px;
+    font-style: italic;
+    color: #d4af37;
+    
+    padding-left: 10px;
+}
+
+
+/*========== RECIPE PAGE ==========*/
+
+#recipe {
+    padding-top: 55px;
+}
+
+/*===== RECIPE DETAILS PAGE =====*/
+
+.recipe-details img {
+    width: 100%;
+}
+
+.recipe-details h1 {
+    font-size: 30px;
+    text-align: center;
+    border: 5px solid #1a1a1a;
+    margin: 10px;
+    padding: 5px;
+}
+
+.price {
+    color: #c0392b;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+
+.recipe-details-serving {
+    padding-top: 15px;
+}
+
+.recipe-details-serving p {
+   padding-left: 17px;
+}
+
+.recipe-details-serving label {
+   padding-left: 20px;
+}
+
+.recipe-details-info-description p {
+    padding-left: 20px;
+}
+
+/*===== PLACE ORDER =====*/
+.btn-center {
+    display: block;
+    background-color: forestgreen;
+    text-decoration: none;
+    text-align: center;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 12px 0;
+    padding: 8px 0;
+}
+
+/*===== TEXT AREA =====*/
+
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #333;
+    border-radius: 5px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+/*===== ORDER PAGE =====*/
+
+.order-body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    min-height: 100vh;
+}
+
+.order-box {
+    background-color: white;
+    width: 400px;
+    margin: 120px auto;
+    padding: 40px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+}
+
+.order-box i {
+    font-size: 60px;
+    color: green;
+}
+
+.order-box h1 {
+    margin-top: 20px;
+}
+
+.order-box p {
+    color: #555;
+}
+
+.order-btn {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #e67e22;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.order-btn:hover {
+    background-color: #d35400;
+}
